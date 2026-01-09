@@ -1,0 +1,2196 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program Pelatihan Metode 4P - Solusi Anxiety & GERD</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Lucide Icons (Icon Package) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0f172a',    /* Slate 900 */
+                            primary: '#0ea5e9', /* Sky 500 */
+                            hover: '#0284c7',   /* Sky 600 */
+                            accent: '#f59e0b',  /* Amber 500 - untuk highlight */
+                            soft: '#f0f9ff',    /* Sky 50 */
+                        }
+                    },
+                    boxShadow: {
+                        'glow': '0 0 20px rgba(14, 165, 233, 0.4)',
+                        'card': '0 10px 40px -10px rgba(0, 0, 0, 0.08)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Utilities */
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+        }
+
+        .wave-separator {
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+            transform: rotate(180deg);
+        }
+
+        .wave-separator svg {
+            position: relative;
+            display: block;
+            width: calc(133% + 1.3px);
+            height: 80px;
+        }
+
+        @media (min-width: 768px) {
+            .wave-separator svg {
+                height: 120px;
+            }
+        }
+
+        /* Smooth Fade In Animation */
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body class="font-sans antialiased overflow-x-hidden bg-slate-50 text-slate-700">
+
+    <!-- HERO SECTION -->
+    <section class="relative w-full min-h-screen flex items-center md:items-end overflow-hidden">
+        <!-- Background Image with Gradient Overlay -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/80 to-brand-dark/30 z-10">
+            </div>
+            <!-- Placeholder image source -->
+            <img src="assets/img/background.jpg" alt="Background Starry Night"
+                class="w-full h-full object-cover object-center">
+        </div>
+
+        <div class="relative z-20 w-full px-4 sm:px-6 md:px-12 lg:px-20 py-16 md:py-32">
+            <div class="max-w-7xl mx-auto">
+                <div class="w-full lg:w-2/3 text-white mb-12 lg:mb-0 text-center lg:text-left">
+                    <div
+                        class="inline-flex items-center gap-2 py-1 px-4 rounded-full bg-brand-primary/20 text-sky-200 border border-brand-primary/30 text-xs font-bold tracking-wider mb-6 uppercase backdrop-blur-sm shadow-glow">
+                        <i data-lucide="shield-check" class="w-4 h-4"></i>
+                        Program Pelatihan Online
+                    </div>
+
+                    <h1 class="text-3xl sm:text-4xl lg:text-6xl font-extrabold leading-tight mb-6">
+                        Sembuh Gerd & Anxiety<br>
+                        dalam <span class="text-brand-primary">4 Bulan</span> dengan<br>
+                        <span
+                            class="text-brand-primary">Metode
+                            4P</span>
+                    </h1>
+
+                    <p
+                        class="text-base lg:text-lg opacity-90 font-light leading-relaxed mb-10 max-w-xl mx-auto lg:mx-0">
+                        Sudah 10 tahun ribuan penderita Gerd Anxiety menjalani metode ini.
+                        Mereka kini merasa bahagia dan sejahtera. <br>
+                        <span class="font-semibold text-white">Kamu berhak pulih, dan kini giliran kamu!</span>
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#solusi"
+                            class="inline-flex justify-center items-center gap-2 bg-brand-primary text-white py-4 px-8 rounded-full font-bold uppercase tracking-wider text-sm shadow-lg shadow-sky-500/30 transition-all duration-300 hover:-translate-y-1 hover:bg-brand-hover">
+                            Lihat Solusinya
+                            <i data-lucide="arrow-down" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#masalah"
+                            class="inline-flex justify-center items-center gap-2 bg-white/10 backdrop-blur-md text-white border border-white/20 py-4 px-8 rounded-full font-bold uppercase tracking-wider text-sm transition-all duration-300 hover:bg-white/20">
+                            Saya Mengalami Ini
+                            <i data-lucide="alert-circle" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MASALAH (PROBLEM) SECTION - DARK THEME -->
+    <section id="masalah" class="w-full py-20 md:py-32 bg-brand-dark text-slate-300 relative overflow-hidden">
+
+        <!-- Decorative Elements -->
+        <div
+            class="absolute top-0 right-0 w-[500px] h-[500px] bg-brand-primary/10 rounded-full blur-[120px] pointer-events-none">
+        </div>
+        <div
+            class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-purple-900/20 rounded-full blur-[100px] pointer-events-none">
+        </div>
+
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4">Bayangkan Ini...</h2>
+                <div
+                    class="w-24 h-1.5 bg-gradient-to-r from-transparent via-brand-primary to-transparent mx-auto rounded-full opacity-80">
+                </div>
+            </div>
+
+            <!-- Story Card -->
+            <div
+                class="bg-slate-800/50 border border-slate-700 rounded-3xl p-6 md:p-12 shadow-2xl backdrop-blur-sm relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-1.5 h-full bg-red-500/80"></div>
+
+                <div class="relative z-10 space-y-8">
+                    <!-- Intro Narrative -->
+                    <div class="space-y-4">
+                        <p class="text-xl md:text-2xl font-serif italic text-white leading-relaxed">
+                            "Jam menunjukkan jam 12 malam. Lampu kamar sudah dimatikan. <br>
+                            <span class="text-red-600 font-semibold not-italic">Tapi tubuh Anda menolak untuk
+                                tenang."</span>
+                        </p>
+
+                        <div class="text-slate-300 leading-relaxed space-y-3 text-lg">
+                            <p>Jantung tiba-tiba berdetak lebih cepat. Dada terasa penuh. Tenggorokan seperti ada yang
+                                mengganjal. Lambung panas, perih, naik ke atas seperti gelombang.</p>
+                            <p class="text-white border-l-4 border-slate-600 pl-4 py-2 italic bg-white/5 rounded-r-lg">
+                                Anda mencoba menarik napas dalam… tapi napas terasa pendek dan tidak memuaskan.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Grid Layout for Thoughts vs Symptoms -->
+                    <div
+                        class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 bg-black/20 rounded-2xl p-6 md:p-8 border border-slate-700/50">
+
+                        <!-- Col 1: Pikiran -->
+                        <div class="bg-slate-900/60 rounded-xl p-6 border border-slate-700 h-full">
+                            <h3 class="text-white font-bold text-lg mb-4 flex items-center gap-2">
+                                <i data-lucide="brain-circuit" class="text-brand-primary w-6 h-6"></i>
+                                Pikiran Mulai Liar:
+                            </h3>
+                            <ul class="space-y-3 text-slate-400 text-sm">
+                                <li class="flex gap-3 items-start"><i data-lucide="help-circle"
+                                        class="w-4 h-4 mt-1 text-slate-600 shrink-0"></i> “Wah, saya kenapa ini?”</li>
+                                <li class="flex gap-3 items-start"><i data-lucide="help-circle"
+                                        class="w-4 h-4 mt-1 text-slate-600 shrink-0"></i> “Apa ini serangan jantung?”
+                                </li>
+                                <li class="flex gap-3 items-start"><i data-lucide="help-circle"
+                                        class="w-4 h-4 mt-1 text-slate-600 shrink-0"></i> “Kok perasaan jadi aneh
+                                    begini?”</li>
+                                <li class="flex gap-3 items-start font-medium text-red-300"><i
+                                        data-lucide="alert-triangle" class="w-4 h-4 mt-1 text-red-500 shrink-0"></i>
+                                    “Jangan-jangan aku akan mati saat ini?”</li>
+                            </ul>
+                        </div>
+
+                        <!-- Col 2: Gejala Fisik -->
+                        <div class="space-y-4">
+                            <div class="text-slate-300 text-sm mb-2">
+                                Semakin Anda cemas, tubuh merespons dengan <span class="text-white font-bold">gejala
+                                    fisik yang nyata:</span>
+                            </div>
+                            <ul class="space-y-2 text-sm text-slate-300">
+                                <li class="flex items-center gap-3 bg-red-500/10 p-2 rounded border border-red-500/20">
+                                    <i data-lucide="x-circle" class="text-red-400 w-4 h-4 shrink-0"></i> Dada terasa
+                                    tertekan & panas
+                                </li>
+                                <li class="flex items-center gap-3 bg-red-500/10 p-2 rounded border border-red-500/20">
+                                    <i data-lucide="x-circle" class="text-red-400 w-4 h-4 shrink-0"></i> Tenggorokan
+                                    tersumbat (Globus)
+                                </li>
+                                <li class="flex items-center gap-3 bg-red-500/10 p-2 rounded border border-red-500/20">
+                                    <i data-lucide="x-circle" class="text-red-400 w-4 h-4 shrink-0"></i> Kembung,
+                                    sendawa terus menerus
+                                </li>
+                                <li class="flex items-center gap-3 bg-red-500/10 p-2 rounded border border-red-500/20">
+                                    <i data-lucide="x-circle" class="text-red-400 w-4 h-4 shrink-0"></i> Keliyengan
+                                    seperti mau pingsan
+                                </li>
+                                <li
+                                    class="flex items-center gap-3 bg-red-500/10 p-2 rounded border border-red-500/20 font-medium text-red-200">
+                                    <i data-lucide="frown" class="text-red-400 w-4 h-4 shrink-0"></i> Rasa teror yang
+                                    mencekam
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Conclusion -->
+                    <div class="pt-6 border-t border-slate-700/50 text-center">
+                        <p class="text-slate-400 mb-3 text-sm font-medium uppercase tracking-wider">Lalu muncul
+                            pertanyaan menghantui:</p>
+                        <h3 class="text-xl md:text-2xl font-bold text-white mb-6">
+                            “Apakah ini <span class="text-red-600">Panic Attack</span> ? <span
+                                class="text-red-600">GERD</span> ? <span class="text-red-600">Anxiety</span> ?”
+                        </h3>
+                        <div
+                            class="bg-gradient-to-r from-red-900/40 to-purple-900/40 rounded-xl p-5 border border-white/10 max-w-3xl mx-auto">
+                            <p class="text-slate-200 leading-relaxed">
+                                Kebingungan itu membuat Anda terjebak dalam <span
+                                    class="text-white font-bold decoration-red-500 underline decoration-2 underline-offset-4">Mode
+                                    Survival</span>. Hari-hari Anda menjadi penuh kewaspadaan dan ketakutan.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Wave Separator -->
+        <div class="wave-separator">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"
+                preserveAspectRatio="none">
+                <path
+                    d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
+                    class="fill-slate-50"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- SECTION: SOLUTION & CYCLE -->
+    <section id="solusi" class="w-full py-20 md:py-28 bg-slate-50 relative z-10">
+        <div class="max-w-4xl mx-auto px-4 sm: px-6 md:px-12">
+
+            <div class="text-left mb-12 md:mb-16">
+                <div
+                    class="inline-flex items-center justify-center gap-2 bg-green-100 text-green-700 px-4 py-1 rounded-full font-bold tracking-widest text-xs uppercase mb-4">
+                    <i data-lucide="leaf" class="w-3 h-3"></i> Holistik & Alami
+                </div>
+                <h2 class="text-3xl sm:text-4xl lg: text-5xl font-bold text-slate-900 mb-6 leading-tight">
+                    SEMBUH <span class="text-brand-primary">TANPA OBAT</span> DALAM 4 BULAN
+                </h2>
+                <p class="text-lg font-medium text-slate-600">
+                    Bersama <span class="text-brand-primary font-bold">Metode 4P</span> – oleh Erik Wibowo
+                </p>
+            </div>
+
+            <!-- Agitation Box -->
+            <div class="bg-white border-l-8 border-brand-primary rounded-r-2xl p-6 md: p-10 mb-16 shadow-card">
+                <div class="flex flex-col md: flex-row gap-6 items-start">
+                    <i data-lucide="quote" class="text-brand-primary w-10 h-10 shrink-0 fill-current opacity-20"></i>
+                    <div>
+                        <p class="text-lg md:text-xl text-slate-700 italic leading-relaxed mb-4">
+                            "GERD kambuhan, kecemasan yang selalu ada, keliyengan, mau pingsan, napas pendek, dada
+                            mengganjal, dan teror pikiran akan kematian…
+                            <br>
+                            <span class="font-bold text-slate-900">Itu bukan karena kamu lemah. Itu karena kamu belum
+                                mengenal 'User Manual' tubuh & pikiranmu sendiri."</span>
+                        </p>
+                        <p class="text-base text-slate-600">
+                            — Erik Wibowo
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- The Cycle Visualization -->
+            <div class="relative">
+                <div class="text-center mb-10">
+                    <h3
+                        class="text-xl md:text-2xl font-bold text-slate-800 border-b-2 border-brand-primary/20 inline-block pb-2">
+                        Lingkaran Setan yang Harus Diputus:
+                    </h3>
+                    <p class="text-slate-600 mt-4 text-sm md:text-base">
+                        Ribuan orang terjebak di lingkaran yang sama. Ini yang terjadi pada tubuh dan pikiranmu:
+                    </p>
+                </div>
+
+                <div class="space-y-0 max-w-xl mx-auto relative">
+                    <!-- Vertical Line Connector -->
+                    <div
+                        class="absolute left-8 top-8 bottom-8 w-0.5 bg-gradient-to-b from-red-200 via-orange-200 to-red-300 -z-10">
+                    </div>
+
+                    <!-- Step 1 -->
+                    <div class="flex items-center gap-4 mb-4 group">
+                        <div
+                            class="w-16 h-16 rounded-full bg-red-100 border-4 border-white text-red-600 flex items-center justify-center font-bold text-xl shadow-sm z-10 shrink-0 group-hover:bg-red-500 group-hover:text-white transition-colors">
+                            1</div>
+                        <div
+                            class="bg-white border border-slate-100 p-5 rounded-xl shadow-sm w-full group-hover:shadow-md transition-shadow">
+                            <p class="text-slate-700"><strong class="text-slate-900">GERD</strong> memicu rasa cemas.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-start pl-[22px] mb-4 text-slate-300">
+                        <i data-lucide="arrow-down" class="w-5 h-5"></i>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="flex items-center gap-4 mb-4 group">
+                        <div
+                            class="w-16 h-16 rounded-full bg-orange-100 border-4 border-white text-orange-600 flex items-center justify-center font-bold text-xl shadow-sm z-10 shrink-0 group-hover:bg-orange-500 group-hover:text-white transition-colors">
+                            2</div>
+                        <div
+                            class="bg-white border border-slate-100 p-5 rounded-xl shadow-sm w-full group-hover:shadow-md transition-shadow">
+                            <p class="text-slate-700"><strong class="text-slate-900">Cemas</strong> memproduksi asam
+                                lambung berlebih — GERD semakin parah.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-start pl-[22px] mb-4 text-slate-300">
+                        <i data-lucide="arrow-down" class="w-5 h-5"></i>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="flex items-center gap-4 mb-4 group">
+                        <div
+                            class="w-16 h-16 rounded-full bg-yellow-100 border-4 border-white text-yellow-600 flex items-center justify-center font-bold text-xl shadow-sm z-10 shrink-0 group-hover:bg-yellow-600 group-hover:text-white transition-colors">
+                            3</div>
+                        <div
+                            class="bg-white border border-slate-100 p-5 rounded-xl shadow-sm w-full group-hover:shadow-md transition-shadow">
+                            <p class="text-slate-700">Muncul <strong class="text-slate-900">puluhan sensasi
+                                    tubuh</strong> yang aneh: napas pendek, dada mengganjal, keliyengan. </p>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-start pl-[22px] mb-4 text-slate-300">
+                        <i data-lucide="arrow-down" class="w-5 h-5"></i>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="flex items-center gap-4 mb-4 group">
+                        <div
+                            class="w-16 h-16 rounded-full bg-purple-100 border-4 border-white text-purple-600 flex items-center justify-center font-bold text-xl shadow-sm z-10 shrink-0 group-hover:bg-purple-600 group-hover:text-white transition-colors">
+                            4</div>
+                        <div
+                            class="bg-white border border-slate-100 p-5 rounded-xl shadow-sm w-full group-hover:shadow-md transition-shadow">
+                            <p class="text-slate-700">Kamu <strong class="text-slate-900">takut penyakit berat</strong>
+                                — jantung? stroke? tumor? </p>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-start pl-[22px] mb-4 text-slate-300">
+                        <i data-lucide="arrow-down" class="w-5 h-5"></i>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="flex items-center gap-4 mb-4 group">
+                        <div
+                            class="w-16 h-16 rounded-full bg-indigo-100 border-4 border-white text-indigo-600 flex items-center justify-center font-bold text-xl shadow-sm z-10 shrink-0 group-hover:bg-indigo-600 group-hover:text-white transition-colors">
+                            5</div>
+                        <div
+                            class="bg-white border border-slate-100 p-5 rounded-xl shadow-sm w-full group-hover:shadow-md transition-shadow">
+                            <p class="text-slate-700"><strong class="text-slate-900">Pikiran makin sibuk
+                                    menganalisa</strong> setiap sensasi — overthinking 24/7.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-start pl-[22px] mb-4 text-slate-300">
+                        <i data-lucide="arrow-down" class="w-5 h-5"></i>
+                    </div>
+
+                    <!-- Step 6 -->
+                    <div class="flex items-center gap-4 mb-4 group">
+                        <div
+                            class="w-16 h-16 rounded-full bg-slate-100 border-4 border-white text-slate-600 flex items-center justify-center font-bold text-xl shadow-sm z-10 shrink-0 group-hover:bg-slate-600 group-hover:text-white transition-colors">
+                            6</div>
+                        <div
+                            class="bg-white border border-slate-100 p-5 rounded-xl shadow-sm w-full group-hover:shadow-md transition-shadow">
+                            <p class="text-slate-700"><strong class="text-slate-900">Tubuh semakin tegang</strong>,
+                                hari-harimu dipenuhi keraguan.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-start pl-[22px] mb-4 text-slate-300">
+                        <i data-lucide="arrow-down" class="w-5 h-5"></i>
+                    </div>
+
+                    <!-- Step 7 -->
+                    <div class="flex items-center gap-4 mb-4 group">
+                        <div
+                            class="w-16 h-16 rounded-full bg-blue-100 border-4 border-white text-blue-600 flex items-center justify-center font-bold text-xl shadow-sm z-10 shrink-0 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                            7</div>
+                        <div
+                            class="bg-white border border-slate-100 p-5 rounded-xl shadow-sm w-full group-hover:shadow-md transition-shadow">
+                            <p class="text-slate-700"><strong class="text-slate-900">Pekerjaan sederhana</strong> pun
+                                menjadi semakin sulit. </p>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-start pl-[22px] mb-4 text-slate-300">
+                        <i data-lucide="arrow-down" class="w-5 h-5"></i>
+                    </div>
+
+                    <!-- Step 8 -->
+                    <div class="flex items-center gap-4 mb-4 group">
+                        <div
+                            class="w-16 h-16 rounded-full bg-teal-100 border-4 border-white text-teal-600 flex items-center justify-center font-bold text-xl shadow-sm z-10 shrink-0 group-hover:bg-teal-600 group-hover:text-white transition-colors">
+                            8</div>
+                        <div
+                            class="bg-white border border-slate-100 p-5 rounded-xl shadow-sm w-full group-hover:shadow-md transition-shadow">
+                            <p class="text-slate-700">Lalu timbul <strong class="text-slate-900">gejala kekurangan
+                                    gizi</strong> yang menambah puluhan sensasi tubuh baru.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-start pl-[22px] mb-4 text-slate-300">
+                        <i data-lucide="arrow-down" class="w-5 h-5"></i>
+                    </div>
+
+                    <!-- Step 9 -->
+                    <div class="flex items-center gap-4 mb-4 group">
+                        <div
+                            class="w-16 h-16 rounded-full bg-pink-100 border-4 border-white text-pink-600 flex items-center justify-center font-bold text-xl shadow-sm z-10 shrink-0 group-hover: bg-pink-600 group-hover:text-white transition-colors">
+                            9</div>
+                        <div
+                            class="bg-white border border-slate-100 p-5 rounded-xl shadow-sm w-full group-hover:shadow-md transition-shadow">
+                            <p class="text-slate-700">Dan itu membuat kamu <strong class="text-slate-900">tambah semakin
+                                    cemas</strong>.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-start pl-[22px] mb-4 text-slate-300">
+                        <i data-lucide="arrow-down" class="w-5 h-5"></i>
+                    </div>
+
+                    <!-- Final Impact -->
+                    <div
+                        class="bg-gradient-to-br from-red-50 to-red-100 border-2 border-red-200 p-6 md:p-8 rounded-2xl shadow-lg text-center relative overflow-hidden">
+                        <!-- Decorative element -->
+                        <div class="absolute top-0 right-0 w-32 h-32 bg-red-200 rounded-full opacity-20 -mr-16 -mt-16">
+                        </div>
+                        <div
+                            class="absolute bottom-0 left-0 w-24 h-24 bg-red-300 rounded-full opacity-20 -ml-12 -mb-12">
+                        </div>
+
+                        <div class="relative z-10">
+                            <div
+                                class="inline-flex items-center justify-center w-16 h-16 bg-red-500 text-white rounded-full mb-4 shadow-lg">
+                                <i data-lucide="repeat" class="w-8 h-8"></i>
+                            </div>
+                            <p class="text-lg md:text-xl text-slate-800 font-bold mb-2">
+                                Dan kecemasan itu membuat GERD kamu <span class="text-red-600">kumat lagi, dan lagi...
+                                </span>
+                            </p>
+                            <p class="text-base text-slate-600 italic">
+                                Lingkaran yang melelahkan ini membuat banyak orang merasa tidak berdaya.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visual Loop Indicator -->
+                <div class="flex justify-center mt-8">
+                    <div class="flex items-center gap-3 text-slate-400">
+                        <div class="w-12 border-t-2 border-dashed border-slate-300"></div>
+                        <i data-lucide="rotate-ccw" class="w-6 h-6"></i>
+                        <span class="text-sm font-medium">Siklus berulang tanpa henti</span>
+                        <i data-lucide="rotate-ccw" class="w-6 h-6"></i>
+                        <div class="w-12 border-t-2 border-dashed border-slate-300"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Closing Statement -->
+            <div class="mt-20 text-center">
+                <div
+                    class="bg-gradient-to-br from-brand-primary to-brand-hover rounded-3xl p-8 md:p-12 shadow-2xl shadow-brand-primary/30 transform hover:-translate-y-1 transition-transform duration-300">
+                    <div
+                        class="inline-flex items-center justify-center w-16 h-16 bg-white/20 backdrop-blur-sm rounded-full mb-6">
+                        <i data-lucide="sparkles" class="w-8 h-8 text-white"></i>
+                    </div>
+                    <p class="text-xl md:text-3xl font-bold text-white leading-snug mb-6">
+                        Tapi hari ini, ada jalan yang lebih masuk akal<br>
+                        dengan <span class="underline decoration-wavy decoration-white/50">bukti konkrit</span> dan
+                        lebih jelas untuk keluar dari semua itu.
+                    </p>
+                    <div class="flex flex-wrap justify-center gap-3 mb-4">
+                        <div
+                            class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-4 py-2 rounded-lg font-semibold text-white">
+                            <i data-lucide="check-circle" class="w-5 h-5"></i>
+                            Tanpa obat
+                        </div>
+                        <div
+                            class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-4 py-2 rounded-lg font-semibold text-white">
+                            <i data-lucide="check-circle" class="w-5 h-5"></i>
+                            Tanpa jamu
+                        </div>
+                        <div
+                            class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-4 py-2 rounded-lg font-semibold text-white">
+                            <i data-lucide="check-circle" class="w-5 h-5"></i>
+                            Tanpa meditasi rumit
+                        </div>
+                    </div>
+                    <p class="text-lg text-white/90 font-medium">
+                        Hanya dengan memahami "User Manual" tubuh & pikiranmu
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    
+    <!-- SECTION 3: SOLUTION (NEW STYLE) -->
+    <section class="w-full py-16 md:py-24 bg-white relative z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 lg:px-20">
+
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 mb-6">
+                    Solusinya: <span class="text-brand-primary">Metode 4P</span>
+                </h2>
+                <p class="text-xl text-slate-600 font-medium mb-4">Ciptaan Erik Wibowo (Sejak 2016)</p>
+                <p class="text-slate-600 leading-relaxed text-lg">
+                    Program 4 Bulan untuk Keluar dari Lingkaran GERD & Kecemasan dan Rubah karakter Kamu yang tadinya
+                    anxiety, menjadi tetap diri kamu namun <strong>Setingkat Lebih Tinggi</strong>.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <!-- Kolom Kiri: Teks -->
+                <div class="order-2 md:order-1">
+                    <h3 class="text-2xl md:text-3xl font-bold text-slate-800 mb-6">Bukan Sekadar "Hilangkan Sensasi"
+                    </h3>
+                    <p class="text-slate-600 mb-6 text-lg">Metode 4P bukan “cara cepat hilangkan sensasi”, tetapi:</p>
+
+                    <ul class="space-y-6">
+                        <li class="flex items-start">
+                            <div
+                                class="flex-shrink-0 w-8 h-8 rounded-full bg-green-100 flex items-center justify-center mt-1 mr-4">
+                                <svg class="w-5 h-5 text-green-600" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <span class="text-slate-700 text-lg">Cara keluar dari lingkaran GERD–Anxiety</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div
+                                class="flex-shrink-0 w-8 h-8 rounded-full bg-green-100 flex items-center justify-center mt-1 mr-4">
+                                <svg class="w-5 h-5 text-green-600" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <span class="text-slate-700 text-lg">Cara membuat kamu mengenali tubuh, pikiran, dan
+                                perasaan kamu (Mastering Your Self)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <div
+                                class="flex-shrink-0 w-8 h-8 rounded-full bg-green-100 flex items-center justify-center mt-1 mr-4">
+                                <svg class="w-5 h-5 text-green-600" fill="none" stroke="currentColor"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M5 13l4 4L19 7"></path>
+                                </svg>
+                            </div>
+                            <span class="text-slate-700 text-lg">Cara meningkatkan kualitas hidup kamu ke level
+                                sejahtera</span>
+                        </li>
+                    </ul>
+
+                    <div class="mt-8 bg-sky-50 border-l-4 border-primary p-6 rounded-r-xl">
+                        <p class="text-slate-700 italic text-lg leading-relaxed">
+                            "Ketika kamu sudah mengenal diri kamu, hidup mu akan lebih sejahtera, sistem saraf kembali
+                            normal, sensasi berhenti hadir, GERD turun, dan kecemasan pun mereda secara natural."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Kolom Kanan: Gambar -->
+                <div class="order-1 md:order-2 flex justify-center">
+                    <div class="relative w-full max-w-md group">
+                        <!-- Decorative glow -->
+                        <div
+                            class="absolute inset-0 bg-primary rounded-full blur-3xl opacity-20 group-hover:opacity-30 transition-opacity duration-500">
+                        </div>
+
+                        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                            alt="Mastering Self"
+                            class="relative rounded-2xl shadow-2xl w-full h-auto object-cover transform transition-transform duration-500 group-hover:-translate-y-2">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION: DETAIL 4P -->
+    <section id="detail-4p" class="w-full py-16 md:py-24 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 lg:px-20">
+
+            <!-- Header -->
+            <div class="max-w-4xl mx-auto text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-6 flex items-center justify-center gap-3">
+                    <i data-lucide="search" class="text-brand-primary w-8 h-8"></i> Apa Itu Metode 4P?
+                </h2>
+                <p class="text-lg text-slate-600 leading-relaxed mb-6">
+                    Metode 4P adalah <strong class="text-slate-900">4 Pola yang bisa kamu pelajari dan latih</strong>
+                    agar kamu bisa <strong class="text-brand-primary">Mastering Your Self</strong> (ke 3 elemen yaitu
+                    tubuh, pikiran, dan perasaan) agar kamu bisa kembali stabil, tenang, dan jadi versi kamu yang lebih
+                    baik dari sebelumnya.
+                </p>
+
+                <!-- Therapeutic Community Badge -->
+                <div
+                    class="inline-flex items-center gap-2 bg-gradient-to-r from-brand-primary/10 to-purple-100 border-2 border-brand-primary/30 px-5 py-3 rounded-xl">
+                    <i data-lucide="users" class="w-5 h-5 text-brand-primary"></i>
+                    <span class="text-sm font-semibold text-slate-800">
+                        Dalam praktek kelas pelatihan online, kita menggunakan pendekatan <span
+                            class="text-brand-primary">THERAPEUTIC COMMUNITY</span> hingga sosial skill kamu juga akan
+                        bertambah.
+                    </span>
+                </div>
+            </div>
+
+            <!-- Grid 4 Pilar -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-20">
+
+                <!-- 1. Pola Makan -->
+                <div
+                    class="bg-white rounded-2xl p-8 shadow-card border border-slate-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-green-100 text-green-600 flex items-center justify-center group-hover:bg-green-600 group-hover:text-white transition-colors shadow-sm">
+                            <i data-lucide="utensils" class="w-7 h-7"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-800">1. Pola Makan</h3>
+                            <span
+                                class="text-xs font-semibold text-green-700 bg-green-50 px-3 py-1 rounded-full border border-green-200">Pilar
+                                Menjaga</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-3 text-slate-600">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check" class="w-5 h-5 text-green-500 shrink-0 mt-0.5"></i>
+                            <span>Membentuk <strong class="text-slate-800">gaya makan yang baru</strong>, sesuai tubuh
+                                masing-masing, agar asam dan gas lambung kembali stabil. </span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check" class="w-5 h-5 text-green-500 shrink-0 mt-0.5"></i>
+                            <span><strong class="text-slate-800">Mengurangi inflamasi</strong>, dan membantu lambung
+                                serta saraf tubuh menjadi tenang.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check" class="w-5 h-5 text-green-500 shrink-0 mt-0.5"></i>
+                            <span><strong class="text-slate-800">Menambal kekurangan gizi dan mineral</strong> yang
+                                kekurangan agar tubuh merasa aman dan stabil.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 2. Pola Hidup -->
+                <div
+                    class="bg-white rounded-2xl p-8 shadow-card border border-slate-100 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-blue-100 text-blue-600 flex items-center justify-center group-hover:bg-blue-600 group-hover:text-white transition-colors shadow-sm">
+                            <i data-lucide="activity" class="w-7 h-7"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-800">2. Pola Hidup</h3>
+                            <span
+                                class="text-xs font-semibold text-blue-700 bg-blue-50 px-3 py-1 rounded-full border border-blue-200">Pilar
+                                Menjaga</span>
+                        </div>
+                    </div>
+                    <ul class="space-y-3 text-slate-600">
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check" class="w-5 h-5 text-blue-500 shrink-0 mt-0.5"></i>
+                            <span><strong class="text-slate-800">Mengatur ritme harian</strong>, tidur, aktivitas, serta
+                                kebiasaan yang memperbaiki regulasi saraf.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check" class="w-5 h-5 text-blue-500 shrink-0 mt-0.5"></i>
+                            <span><strong class="text-slate-800">Meminimalisir overthinking</strong>, pikiran tidak
+                                terarah. </span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check" class="w-5 h-5 text-blue-500 shrink-0 mt-0.5"></i>
+                            <span>Belajar <strong class="text-slate-800">mengendalikan pola nafas</strong> agar dapat
+                                mengendalikan pola pikir. </span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i data-lucide="check" class="w-5 h-5 text-blue-500 shrink-0 mt-0.5"></i>
+                            <span>Belajar <strong class="text-slate-800">ilmu disiplin</strong>, yaitu sebuah skill yang
+                                pasti dimiliki oleh orang-orang sukses di dunia.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 3. Pola Pikir -->
+                <div
+                    class="bg-gradient-to-br from-purple-50 to-white rounded-2xl p-8 shadow-card border-2 border-purple-200 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group relative overflow-hidden">
+                    <!-- Decorative element -->
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-purple-100 rounded-full opacity-30 -mr-16 -mt-16">
+                    </div>
+
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div
+                                class="w-14 h-14 rounded-2xl bg-purple-100 text-purple-600 flex items-center justify-center group-hover:bg-purple-600 group-hover:text-white transition-colors shadow-md">
+                                <i data-lucide="brain" class="w-7 h-7"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-800">3. Pola Pikir</h3>
+                                <span
+                                    class="text-xs font-semibold text-white bg-brand-primary px-3 py-1 rounded-full shadow-sm">Pilar
+                                    Merubah ⚡</span>
+                            </div>
+                        </div>
+                        <ul class="space-y-3 text-slate-600">
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-purple-500 shrink-0 mt-0.5"></i>
+                                <span><strong class="text-slate-800">Mengubah cara pikiran menafsirkan sensasi
+                                        tubuh</strong>, sehingga kamu tidak lagi reaktif dan tidak berpikir yang
+                                    negatif. </span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-purple-500 shrink-0 mt-0.5"></i>
+                                <span><strong class="text-slate-800">Mengubah cara pandang</strong> kamu dalam masalah
+                                    kehidupan, hubungan, cinta, kesehatan dan keuangan.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-purple-500 shrink-0 mt-0.5"></i>
+                                <span><strong class="text-slate-800">Menghentikan kebiasaan percaya akan asumsi</strong>
+                                    dibanding kenyataan.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-purple-500 shrink-0 mt-0.5"></i>
+                                <span>Merubah pikiran yang <strong class="text-slate-800">terlalu analisator,
+                                        overthinking dan takut akan masa depan</strong>.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-purple-500 shrink-0 mt-0.5"></i>
+                                <span>Menjaga agar <strong class="text-slate-800">pikiran kamu dibawah kendali
+                                        kamu</strong> (bukan sebaliknya).</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-purple-500 shrink-0 mt-0.5"></i>
+                                <span>Membuat pikiran kamu <strong class="text-slate-800">kecanduan akan
+                                        kebahagiaan</strong>, bukan kecemasan.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 4. Pola Sifat -->
+                <div
+                    class="bg-gradient-to-br from-orange-50 to-white rounded-2xl p-8 shadow-card border-2 border-orange-200 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 group relative overflow-hidden">
+                    <!-- Decorative element -->
+                    <div class="absolute bottom-0 left-0 w-32 h-32 bg-orange-100 rounded-full opacity-30 -ml-16 -mb-16">
+                    </div>
+
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div
+                                class="w-14 h-14 rounded-2xl bg-orange-100 text-orange-600 flex items-center justify-center group-hover:bg-orange-600 group-hover:text-white transition-colors shadow-md">
+                                <i data-lucide="user-plus" class="w-7 h-7"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-800">4. Pola Sifat / Karakter</h3>
+                                <span
+                                    class="text-xs font-semibold text-white bg-brand-primary px-3 py-1 rounded-full shadow-sm">Pilar
+                                    Merubah ⚡</span>
+                            </div>
+                        </div>
+                        <ul class="space-y-3 text-slate-600">
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"></i>
+                                <span><strong class="text-slate-800">Mengubah karakter kamu yang lama</strong> yang
+                                    ujungnya anxiety, menjadi pribadi yang lebih baik.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"></i>
+                                <span>Menghilangkan sifat <strong class="text-slate-800">(perfeksionis, takut salah,
+                                        memendam, malas, sombong, tidak disiplin)</strong>.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"></i>
+                                <span>Memiliki pribadi <strong class="text-slate-800">disiplin dan mampu berkerjasama
+                                        dengan orang lain</strong> (Social Skill).</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"></i>
+                                <span>Merubah pribadi yang <strong class="text-slate-800">pesimis menjadi
+                                        optimis</strong>.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"></i>
+                                <span>Meningkatkan <strong class="text-slate-800">kepercayaan diri</strong> akan tubuh
+                                    kamu dan kesadaran kamu.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i data-lucide="check" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"></i>
+                                <span><strong class="text-brand-primary text-lg">Mastering Your Self ✨</strong></span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Horizontal Divider -->
+            <div class="relative mb-16">
+                <div class="absolute inset-0 flex items-center">
+                    <div class="w-full border-t-2 border-slate-200"></div>
+                </div>
+                <div class="relative flex justify-center">
+                    <span class="bg-white px-4 text-slate-400">
+                        <i data-lucide="sparkles" class="w-6 h-6"></i>
+                    </span>
+                </div>
+            </div>
+
+            <!-- Transformation Section -->
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-12">
+                    <h3 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-4">
+                        Tujuan Akhirnya Bukan Sekadar <span class="line-through text-slate-400">"Tidak Cemas"</span>
+                    </h3>
+                    <p class="text-xl text-brand-primary font-semibold">
+                        Tujuannya adalah menjadi <span class="underline decoration-wavy">pribadi baru yang kuat &
+                            matang</span>.
+                    </p>
+                </div>
+
+                <!-- Transformation Cards -->
+                <div
+                    class="bg-gradient-to-br from-slate-50 to-white rounded-3xl p-8 md:p-12 shadow-xl border border-slate-200">
+
+                    <!-- Character Transformation -->
+                    <div class="mb-10">
+                        <h4 class="text-lg font-bold text-slate-800 mb-6 flex items-center gap-2">
+                            <i data-lucide="arrow-right-circle" class="text-brand-primary w-6 h-6"></i>
+                            Kamu akan mengubah:
+                        </h4>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <!-- Transformation Item -->
+                            <div
+                                class="bg-white rounded-xl p-5 shadow-sm border border-slate-100 flex items-center gap-4 hover:shadow-md transition-shadow group">
+                                <div class="flex items-center gap-3 flex-1">
+                                    <span class="text-red-500 font-medium group-hover:scale-110 transition-transform">❌
+                                        Perfeksionis</span>
+                                    <i data-lucide="arrow-right" class="text-slate-300 w-5 h-5 shrink-0"></i>
+                                    <span
+                                        class="text-green-600 font-semibold group-hover:scale-110 transition-transform">✅
+                                        Realistis</span>
+                                </div>
+                            </div>
+
+                            <div
+                                class="bg-white rounded-xl p-5 shadow-sm border border-slate-100 flex items-center gap-4 hover:shadow-md transition-shadow group">
+                                <div class="flex items-center gap-3 flex-1">
+                                    <span class="text-red-500 font-medium group-hover:scale-110 transition-transform">❌
+                                        Takut salah</span>
+                                    <i data-lucide="arrow-right" class="text-slate-300 w-5 h-5 shrink-0"></i>
+                                    <span
+                                        class="text-green-600 font-semibold group-hover:scale-110 transition-transform">✅
+                                        Berani mencoba</span>
+                                </div>
+                            </div>
+
+                            <div
+                                class="bg-white rounded-xl p-5 shadow-sm border border-slate-100 flex items-center gap-4 hover:shadow-md transition-shadow group">
+                                <div class="flex items-center gap-3 flex-1">
+                                    <span class="text-red-500 font-medium group-hover:scale-110 transition-transform">❌
+                                        Pemendam</span>
+                                    <i data-lucide="arrow-right" class="text-slate-300 w-5 h-5 shrink-0"></i>
+                                    <span
+                                        class="text-green-600 font-semibold group-hover:scale-110 transition-transform">✅
+                                        Komunikatif</span>
+                                </div>
+                            </div>
+
+                            <div
+                                class="bg-white rounded-xl p-5 shadow-sm border border-slate-100 flex items-center gap-4 hover:shadow-md transition-shadow group">
+                                <div class="flex items-center gap-3 flex-1">
+                                    <span class="text-red-500 font-medium group-hover:scale-110 transition-transform">❌
+                                        Malas</span>
+                                    <i data-lucide="arrow-right" class="text-slate-300 w-5 h-5 shrink-0"></i>
+                                    <span
+                                        class="text-green-600 font-semibold group-hover:scale-110 transition-transform">✅
+                                        Disiplin</span>
+                                </div>
+                            </div>
+
+                            <div
+                                class="bg-white rounded-xl p-5 shadow-sm border border-slate-100 flex items-center gap-4 hover:shadow-md transition-shadow group md:col-span-2">
+                                <div class="flex items-center gap-3 flex-1 justify-center">
+                                    <span class="text-red-500 font-medium group-hover:scale-110 transition-transform">❌
+                                        Pesimis</span>
+                                    <i data-lucide="arrow-right" class="text-slate-300 w-5 h-5 shrink-0"></i>
+                                    <span
+                                        class="text-green-600 font-semibold group-hover: scale-110 transition-transform">✅
+                                        Optimis</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skills Enhancement -->
+                    <div>
+                        <h4 class="text-lg font-bold text-slate-800 mb-6 flex items-center gap-2">
+                            <i data-lucide="trending-up" class="text-brand-primary w-6 h-6"></i>
+                            Kamu juga akan meningkatkan:
+                        </h4>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <!-- Skill Item -->
+                            <div
+                                class="bg-gradient-to-br from-blue-50 to-white rounded-xl p-5 text-center shadow-sm border border-blue-100 hover:shadow-md hover:-translate-y-1 transition-all">
+                                <div
+                                    class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                                    <i data-lucide="shield-check" class="text-blue-600 w-6 h-6"></i>
+                                </div>
+                                <p class="font-semibold text-slate-800 text-sm">Percaya Diri</p>
+                            </div>
+
+                            <div
+                                class="bg-gradient-to-br from-purple-50 to-white rounded-xl p-5 text-center shadow-sm border border-purple-100 hover:shadow-md hover:-translate-y-1 transition-all">
+                                <div
+                                    class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                                    <i data-lucide="eye" class="text-purple-600 w-6 h-6"></i>
+                                </div>
+                                <p class="font-semibold text-slate-800 text-sm">Kesadaran Diri</p>
+                            </div>
+
+                            <div
+                                class="bg-gradient-to-br from-green-50 to-white rounded-xl p-5 text-center shadow-sm border border-green-100 hover: shadow-md hover:-translate-y-1 transition-all">
+                                <div
+                                    class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                                    <i data-lucide="users" class="text-green-600 w-6 h-6"></i>
+                                </div>
+                                <p class="font-semibold text-slate-800 text-sm">Kemampuan Sosial</p>
+                            </div>
+
+                            <div
+                                class="bg-gradient-to-br from-orange-50 to-white rounded-xl p-5 text-center shadow-sm border border-orange-100 hover:shadow-md hover:-translate-y-1 transition-all">
+                                <div
+                                    class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-3">
+                                    <i data-lucide="heart" class="text-orange-600 w-6 h-6"></i>
+                                </div>
+                                <p class="font-semibold text-slate-800 text-sm">Emotional Maturity</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Final Statement -->
+                <div class="mt-12 text-center">
+                    <div
+                        class="inline-flex items-center gap-3 bg-gradient-to-r from-brand-primary to-brand-hover px-8 py-4 rounded-2xl shadow-lg shadow-brand-primary/30">
+                        <i data-lucide="lock" class="text-white w-6 h-6"></i>
+                        <p class="text-white font-bold text-lg">
+                            Inilah yang membuat pemulihan kamu <span class="underline decoration-wavy">permanen</span>.
+                        </p>
+                        <i data-lucide="check-circle-2" class="text-white w-6 h-6"></i>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    
+    <section class="relative w-full min-h-[60vh] flex items-center md:items-end overflow-hidden">
+        <div class="absolute inset-0 z-0">
+             <div class="absolute inset-0 bg-gradient-to-r from-dark/80 via-dark/50 to-dark/80 z-10"></div>
+            <img src="assets/img/bottle-light.jpg" alt="Bottle with Light" class="w-full h-full object-cover object-center">
+        </div>
+        <div class="relative z-20 w-full px-4 sm:px-6 md:px-12 lg:px-20 py-16 md:py-20">
+            <div class="max-w-7xl mx-auto flex justify-center md:justify-end">
+                <div class="max-w-3xl text-center md:text-right">
+                    <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight mb-6 text-shadow">
+                        Bukan Hanya Pulih, <br>
+                        Tujuan Pelatihan <span class="text-brand-primary">Metode 4P</span> adalah <br>
+                        Membuat Kamu Lebih Sejahtera.
+                    </h2>
+                    <p class="text-sm sm:text-base lg:text-lg text-white leading-relaxed mb-3 opacity-90 text-shadow italic">
+                        "Belajarlah Untuk Menjadi Sejahtera. Menjadi Versi Diri Kamu Yang Lebih Tinggi. 
+                        Dengan Begitu Anxiety Kamu Gak akan Kumat Kumatan Lagi..."
+                    </p>
+                    <p class="text-xs sm:text-sm text-white opacity-70 font-semibold tracking-wider text-shadow">
+                        ~ ERIK WIBOWO
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION:  TIMELINE 4 BULAN -->
+    <section class="w-full py-16 md:py-24 bg-brand-soft">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 lg:px-20">
+
+            <!-- Header -->
+            <div class="text-center mb-16">
+                <span
+                    class="inline-block py-1 px-3 rounded-full bg-white text-brand-primary border border-brand-primary/20 text-sm font-semibold mb-4 shadow-sm">
+                    Mentoring Eksklusif
+                </span>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 mb-6">
+                    Selama <span class="text-brand-primary">4 Bulan</span>, Kamu Akan Dibimbing Dalam Grup WA…
+                </h2>
+                <p class="text-slate-600 max-w-3xl mx-auto text-lg mb-8">
+                    Bukan program teoretis — ini <strong class="text-slate-800">pendampingan bertahap, massive,
+                        terstruktur</strong>, dan paling mudah dipahami.
+                </p>
+
+                <!-- Program Highlights -->
+                <div class="max-w-5xl mx-auto bg-white rounded-2xl p-8 shadow-lg border border-slate-200">
+                    <h3 class="text-lg font-bold text-slate-800 mb-6 flex items-center justify-center gap-2">
+                        <i data-lucide="clipboard-check" class="w-5 h-5 text-brand-primary"></i>
+                        Ini Bukan Webinar Biasa. Ini Bukan Sekadar Pelatihan.
+                        <span class="text-brand-primary">Ini Adalah Perjalanan Transformasi Diri.</span>
+                    </h3>
+                    <div class="grid grid-cols-1 md: grid-cols-2 lg:grid-cols-3 gap-4 text-left">
+                        <div class="flex items-start gap-2 text-sm text-slate-700">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-brand-primary shrink-0 mt-0.5"></i>
+                            <span>Program latihan mingguan <strong>(step by step)</strong></span>
+                        </div>
+                        <div class="flex items-start gap-2 text-sm text-slate-700">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-brand-primary shrink-0 mt-0.5"></i>
+                            <span>Pendampingan online & diskusi komunitas</span>
+                        </div>
+                        <div class="flex items-start gap-2 text-sm text-slate-700">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-brand-primary shrink-0 mt-0.5"></i>
+                            <span>Pembentukan kebiasaan baru</span>
+                        </div>
+                        <div class="flex items-start gap-2 text-sm text-slate-700">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-brand-primary shrink-0 mt-0.5"></i>
+                            <span>Latihan pola makan & hidup yang <strong>dipersonalisasi</strong></span>
+                        </div>
+                        <div class="flex items-start gap-2 text-sm text-slate-700">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-brand-primary shrink-0 mt-0.5"></i>
+                            <span>Praktik napas & regulasi saraf</span>
+                        </div>
+                        <div class="flex items-start gap-2 text-sm text-slate-700">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-brand-primary shrink-0 mt-0.5"></i>
+                            <span>Latihan pola pikir (reframing, awareness, mindful response)</span>
+                        </div>
+                        <div class="flex items-start gap-2 text-sm text-slate-700">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-brand-primary shrink-0 mt-0.5"></i>
+                            <span>Koreksi pola sifat & karakter</span>
+                        </div>
+                        <div class="flex items-start gap-2 text-sm text-slate-700">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-brand-primary shrink-0 mt-0.5"></i>
+                            <span>Dukungan komunitas yang saling menguatkan</span>
+                        </div>
+                        <div class="flex items-start gap-2 text-sm text-slate-700">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-brand-primary shrink-0 mt-0.5"></i>
+                            <span>Dibimbing oleh <strong>mentor handal</strong> yang dulu juga pernah sakit seperti
+                                kamu</span>
+                        </div>
+                        <div class="flex items-start gap-2 text-sm text-slate-700">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-brand-primary shrink-0 mt-0.5"></i>
+                            <span>Evaluasi dalam bentuk <strong>rapot progress</strong> kamu setiap 2 minggu</span>
+                        </div>
+                        <div class="flex items-start gap-2 text-sm text-slate-700">
+                            <i data-lucide="check-circle" class="w-5 h-5 text-brand-primary shrink-0 mt-0.5"></i>
+                            <span>Arahan untuk membangun versi diri yang <strong>jauh lebih stabil, sehat, dan
+                                    dewasa</strong></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Timeline Cards -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+
+                <!-- BULAN 1 -->
+                <div
+                    class="bg-white rounded-3xl p-8 md:p-10 border-2 border-blue-200 shadow-lg relative overflow-hidden group hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+                    <!-- Decorative Number -->
+                    <div
+                        class="absolute right-4 top-4 opacity-10 font-black text-8xl text-blue-500 group-hover:opacity-20 transition-opacity">
+                        01</div>
+
+                    <div class="relative z-10">
+                        <!-- Badge -->
+                        <div class="flex items-center gap-3 mb-5">
+                            <span
+                                class="inline-block bg-blue-100 text-blue-700 text-xs font-bold px-4 py-2 rounded-full border border-blue-200">BASIC</span>
+                            <span class="text-xs text-slate-500 font-medium">🔵 BULAN 1</span>
+                        </div>
+
+                        <!-- Title -->
+                        <h3 class="text-2xl font-bold text-slate-900 mb-3">
+                            Mengetahui Tubuh & Menstabilkan Aslam dan Gaslam
+                        </h3>
+                        <p class="text-brand-primary text-base font-semibold mb-6 italic">
+                            Fokus utama: membuat tubuh merasa aman dulu.
+                        </p>
+
+                        <!-- What You'll Learn -->
+                        <div class="mb-6">
+                            <p class="text-sm font-bold text-slate-700 mb-3">Kamu akan masuk ke tahap: </p>
+                            <ul class="space-y-2.5 text-sm text-slate-600">
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-blue-500 shrink-0 mt-0.5"></i>
+                                    <span>Menata <strong class="text-slate-800">pola makan
+                                            anti-inflamasi</strong></span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-blue-500 shrink-0 mt-0.5"></i>
+                                    <span>Mengurangi <strong class="text-slate-800">ketergantungan pada googling
+                                            medis</strong></span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-blue-500 shrink-0 mt-0.5"></i>
+                                    <span>Cara mengatasi <strong class="text-slate-800">refluks, kembung, rasa tidak
+                                            nyaman</strong> disekitar dada</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-blue-500 shrink-0 mt-0.5"></i>
+                                    <span>Mengetahui <strong class="text-slate-800">penyebab serangan
+                                            lambung</strong></span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-blue-500 shrink-0 mt-0.5"></i>
+                                    <span>Cara menghadapi sensasi lambung</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-blue-500 shrink-0 mt-0.5"></i>
+                                    <span>Menjawab ketakutan <em>"kenapa ada sensasi ini?"</em></span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Results -->
+                        <div class="bg-gradient-to-br from-blue-50 to-slate-50 p-5 rounded-2xl border border-blue-100">
+                            <p class="font-bold text-slate-800 text-sm mb-3 flex items-center gap-2">
+                                <i data-lucide="sparkles" class="w-4 h-4 text-blue-500"></i>
+                                Hasil yang biasa muncul di Bulan 1:
+                            </p>
+                            <ul class="space-y-1.5 text-xs text-slate-700">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-500 shrink-0">✔</span>
+                                    <span>Sesak dan deg-degan, dan puluhan sensasi mulai menghilang</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-500 shrink-0">✔</span>
+                                    <span>Tubuh lebih stabil</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-500 shrink-0">✔</span>
+                                    <span>Kepanikan jauh menurun</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-500 shrink-0">✔</span>
+                                    <span>Pikiran cemas tidak segampang itu naik lagi</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BULAN 2 -->
+                <div
+                    class="bg-white rounded-3xl p-8 md:p-10 border-2 border-teal-200 shadow-lg relative overflow-hidden group hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+                    <div
+                        class="absolute right-4 top-4 opacity-10 font-black text-8xl text-teal-500 group-hover:opacity-20 transition-opacity">
+                        02</div>
+
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-3 mb-5">
+                            <span
+                                class="inline-block bg-teal-100 text-teal-700 text-xs font-bold px-4 py-2 rounded-full border border-teal-200">BASIC</span>
+                            <span class="text-xs text-slate-500 font-medium">🔵 BULAN 2</span>
+                        </div>
+
+                        <h3 class="text-2xl font-bold text-slate-900 mb-3">
+                            Mengubah Pola Hidup & Menghentikan Trigger Kecemasan
+                        </h3>
+                        <p class="text-brand-primary text-base font-semibold mb-6 italic">
+                            Fokus utama: mengatur ritme hidup agar tubuh tidak mudah tegang.
+                        </p>
+
+                        <div class="mb-6">
+                            <p class="text-sm font-bold text-slate-700 mb-3">Yang kamu pelajari:</p>
+                            <ul class="space-y-2.5 text-sm text-slate-600">
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-500 shrink-0 mt-0.5"></i>
+                                    <span><strong class="text-slate-800">Kebiasaan harian</strong> yang mempercepat
+                                        pemulihan</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-500 shrink-0 mt-0.5"></i>
+                                    <span>Menghentikan <strong class="text-slate-800">perilaku yang diam-diam memicu
+                                            kecemasan</strong></span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-500 shrink-0 mt-0.5"></i>
+                                    <span><strong class="text-slate-800">Manajemen stress yang benar</strong> untuk
+                                        penderita GERD + anxiety</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-500 shrink-0 mt-0.5"></i>
+                                    <span><strong class="text-slate-800">Menstabilkan jam tubuh</strong>, aktivitas, dan
+                                        produksi energi harian</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-500 shrink-0 mt-0.5"></i>
+                                    <span>Mengurangi kepekaan tubuh terhadap sensasi</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="bg-gradient-to-br from-teal-50 to-slate-50 p-5 rounded-2xl border border-teal-100">
+                            <p class="font-bold text-slate-800 text-sm mb-3 flex items-center gap-2">
+                                <i data-lucide="sparkles" class="w-4 h-4 text-teal-500"></i>
+                                Hasil bulan 2:
+                            </p>
+                            <ul class="space-y-1.5 text-xs text-slate-700">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-500 shrink-0">✔</span>
+                                    <span>Sensasi makin jarang muncul</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-500 shrink-0">✔</span>
+                                    <span>Semakin jarang cemas tanpa alasan</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-500 shrink-0">✔</span>
+                                    <span>Emosi lebih stabil</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-500 shrink-0">✔</span>
+                                    <span>Keliyengan menghilang</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-500 shrink-0">✔</span>
+                                    <span>Mengerti bagaimana cara mengendalikan tubuh agar tidak timbul sensasi di
+                                        kemudian hari</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-500 shrink-0">✔</span>
+                                    <span>Mampu menjaga tubuh kamu sendiri, yang berbeda-beda dan unik di setiap
+                                        orang</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BULAN 3 -->
+                <div
+                    class="bg-gradient-to-br from-purple-50 to-white rounded-3xl p-8 md:p-10 border-2 border-purple-300 shadow-xl relative overflow-hidden group hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+                    <div
+                        class="absolute right-4 top-4 opacity-10 font-black text-8xl text-purple-500 group-hover:opacity-20 transition-opacity">
+                        03</div>
+
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-3 mb-5">
+                            <span
+                                class="inline-block bg-purple-100 text-purple-700 text-xs font-bold px-4 py-2 rounded-full border border-purple-200 shadow-sm">ADVANCE
+                                ⚡</span>
+                            <span class="text-xs text-slate-500 font-medium">🔵 BULAN 3</span>
+                        </div>
+
+                        <h3 class="text-2xl font-bold text-slate-900 mb-3">
+                            Mengubah Pola Pikir yang Memicu Ketakutan
+                        </h3>
+                        <p class="text-brand-primary text-base font-semibold mb-6 italic">
+                            Fokus utama: reset cara pola otakmu berpikir.
+                        </p>
+
+                        <div class="mb-6">
+                            <p class="text-sm font-bold text-slate-700 mb-3">Di tahap ini kamu belajar:</p>
+                            <ul class="space-y-2.5 text-sm text-slate-600">
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-purple-500 shrink-0 mt-0.5"></i>
+                                    <span><strong class="text-slate-800">Mengubah cara berpikir tanpa
+                                            affirmasi</strong></span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-purple-500 shrink-0 mt-0.5"></i>
+                                    <span>Menangani <strong class="text-slate-800">overthinking dan pikiran
+                                            asumsi-asumsi</strong> yang belum tentu terjadi</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-purple-500 shrink-0 mt-0.5"></i>
+                                    <span>Mengurangi <strong class="text-slate-800">ketergantungan pada orang
+                                            lain</strong> dan situasi</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-purple-500 shrink-0 mt-0.5"></i>
+                                    <span>Mengatasi pikiran <em>"kalau kambuh gimana?"</em></span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-purple-500 shrink-0 mt-0.5"></i>
+                                    <span>Mengerti <strong class="text-slate-800">kenapa sensasi bukan
+                                            ancaman</strong></span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-purple-500 shrink-0 mt-0.5"></i>
+                                    <span>Mengerti cara kerja <strong class="text-slate-800">asumsi, memori, dan
+                                            imajinasi</strong></span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-purple-500 shrink-0 mt-0.5"></i>
+                                    <span><strong class="text-slate-800">Mindful dan stabil</strong> dalam bernafas dan
+                                        meditasi harian</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div
+                            class="bg-gradient-to-br from-purple-100 to-slate-50 p-5 rounded-2xl border-2 border-purple-200 shadow-sm">
+                            <p class="font-bold text-slate-800 text-sm mb-3 flex items-center gap-2">
+                                <i data-lucide="sparkles" class="w-4 h-4 text-purple-500"></i>
+                                Hasil bulan 3:
+                            </p>
+                            <ul class="space-y-1.5 text-xs text-slate-700">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-500 shrink-0">✔</span>
+                                    <span><strong>Emotional intelligence meningkat</strong></span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-500 shrink-0">✔</span>
+                                    <span>Tidak takut GERD kambuh</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-500 shrink-0">✔</span>
+                                    <span>Mulai berani menghadapi kenyataan</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-500 shrink-0">✔</span>
+                                    <span>Tidak mudah terpicu berita negatif</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-500 shrink-0">✔</span>
+                                    <span>Pikiran jauh lebih dewasa & stabil</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BULAN 4 -->
+                <div
+                    class="bg-gradient-to-br from-orange-50 to-white rounded-3xl p-8 md:p-10 border-2 border-orange-300 shadow-xl relative overflow-hidden group hover:shadow-2xl hover:-translate-y-1 transition-all duration-300">
+                    <div
+                        class="absolute right-4 top-4 opacity-10 font-black text-8xl text-orange-500 group-hover:opacity-20 transition-opacity">
+                        04</div>
+
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-3 mb-5">
+                            <span
+                                class="inline-block bg-orange-100 text-orange-700 text-xs font-bold px-4 py-2 rounded-full border border-orange-200 shadow-sm">ADVANCE
+                                ⚡</span>
+                            <span class="text-xs text-slate-500 font-medium">🔵 BULAN 4</span>
+                        </div>
+
+                        <h3 class="text-2xl font-bold text-slate-900 mb-3">
+                            Perubahan Karakter & Kenaikan Level Hidup
+                        </h3>
+                        <p class="text-brand-primary text-base font-semibold mb-6 italic">
+                            Fokus utama: bukan hanya sembuh — tapi naik level.
+                        </p>
+
+                        <div class="mb-6">
+                            <p class="text-sm font-bold text-slate-700 mb-3">Yang dibangun di bulan ini:</p>
+                            <ul class="space-y-2.5 text-sm text-slate-600">
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"></i>
+                                    <span><strong class="text-slate-800">Mengubah karakter lama</strong> yang memicu
+                                        kecemasan <br><em class="text-xs">(perfeksionis, takut salah, jumawa, malas,
+                                            tidak konsisten, menunda-nunda, dll)</em></span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"></i>
+                                    <span>Menjadi <strong class="text-slate-800">pribadi yang lebih baik</strong></span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"></i>
+                                    <span>Melatih cara <strong class="text-slate-800">merespons masalah hidup tanpa
+                                            cemas</strong></span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"></i>
+                                    <span>Merasa <strong class="text-slate-800">layak, aman, dan kuat secara
+                                            mental</strong></span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle-2" class="w-5 h-5 text-orange-500 shrink-0 mt-0.5"></i>
+                                    <span>Menjadi pribadi yang <strong class="text-slate-800">sejahtera</strong> — bukan
+                                        sekadar tidak cemas</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div
+                            class="bg-gradient-to-br from-orange-100 to-slate-50 p-5 rounded-2xl border-2 border-orange-200 shadow-sm">
+                            <p class="font-bold text-slate-800 text-sm mb-3 flex items-center gap-2">
+                                <i data-lucide="sparkles" class="w-4 h-4 text-orange-500"></i>
+                                Hasil bulan 4:
+                            </p>
+                            <ul class="space-y-1.5 text-xs text-slate-700">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-500 shrink-0">✔</span>
+                                    <span><strong>Hidup jauh lebih ringan</strong></span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-500 shrink-0">✔</span>
+                                    <span>Tidak mudah takut atau trauma dengan sensasi lama</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-500 shrink-0">✔</span>
+                                    <span>Kesehatan mental dan fisik kembali ke versi terbaik kamu</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-500 shrink-0">✔</span>
+                                    <span><strong>Kamu naik satu tingkat</strong> sebagai pribadi yang lebih kuat</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-green-500 shrink-0">✔</span>
+                                    <span>Orang disekitar kamu akan merasakan bahwa karakter kamu sudah jauh
+                                        berubah</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Why It's Effective Section -->
+            <div class="max-w-5xl mx-auto mb-16">
+                <div
+                    class="bg-gradient-to-br from-white to-slate-50 rounded-3xl p-10 md:p-14 shadow-2xl border-2 border-brand-primary/20">
+                    <div class="text-center mb-10">
+                        <div
+                            class="inline-flex items-center justify-center w-16 h-16 bg-brand-primary/10 rounded-full mb-4">
+                            <i data-lucide="lightbulb" class="w-8 h-8 text-brand-primary"></i>
+                        </div>
+                        <h3 class="text-2xl md:text-3xl font-bold text-slate-900 mb-4">
+                            🌟 Inilah Kenapa Metode 4P Efektif Selama 4 Bulan
+                        </h3>
+                        <p class="text-lg text-slate-600">
+                            Karena <strong class="text-brand-primary">pemulihan tidak digesa</strong>. <br>
+                            Ia dibangun <strong class="text-slate-800">bertahap, dalam, dan menyeluruh</strong>:
+                        </p>
+                    </div>
+
+                    <!-- Process Flow -->
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-md border border-slate-100 text-center group hover:shadow-lg hover:-translate-y-1 transition-all">
+                            <div
+                                class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-3 group-hover:bg-blue-500 transition-colors">
+                                <span
+                                    class="text-2xl font-bold text-blue-600 group-hover:text-white transition-colors">1</span>
+                            </div>
+                            <p class="font-bold text-slate-800 text-sm">Stabilkan tubuh</p>
+                        </div>
+
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-md border border-slate-100 text-center group hover:shadow-lg hover:-translate-y-1 transition-all">
+                            <div
+                                class="w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center mx-auto mb-3 group-hover:bg-teal-500 transition-colors">
+                                <span
+                                    class="text-2xl font-bold text-teal-600 group-hover:text-white transition-colors">2</span>
+                            </div>
+                            <p class="font-bold text-slate-800 text-sm">Stabilkan hidup</p>
+                        </div>
+
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-md border border-slate-100 text-center group hover:shadow-lg hover:-translate-y-1 transition-all">
+                            <div
+                                class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-3 group-hover:bg-purple-500 transition-colors">
+                                <span
+                                    class="text-2xl font-bold text-purple-600 group-hover:text-white transition-colors">3</span>
+                            </div>
+                            <p class="font-bold text-slate-800 text-sm">Stabilkan pikiran</p>
+                        </div>
+
+                        <div
+                            class="bg-white rounded-2xl p-6 shadow-md border border-slate-100 text-center group hover:shadow-lg hover:-translate-y-1 transition-all">
+                            <div
+                                class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-3 group-hover:bg-orange-500 transition-colors">
+                                <span
+                                    class="text-2xl font-bold text-orange-600 group-hover:text-white transition-colors">4</span>
+                            </div>
+                            <p class="font-bold text-slate-800 text-sm">Stabilkan karakter</p>
+                        </div>
+                    </div>
+
+                    <!-- Result Statement -->
+                    <div class="mt-10 text-center">
+                        <div
+                            class="inline-flex flex-col sm:flex-row items-center gap-3 bg-gradient-to-r from-brand-primary to-brand-hover px-8 py-5 rounded-2xl shadow-lg">
+                            <i data-lucide="trophy" class="w-8 h-8 text-white"></i>
+                            <p class="text-white font-bold text-lg">
+                                Hasilnya: kamu akan <span class="underline decoration-wavy">sejahtera</span>, bukan
+                                hanya "hilangkan sensasi saja".
+                            </p>
+                        </div>
+                        <p class="mt-6 text-sm text-slate-600 italic">
+                            Jika karakter kamu sudah berubah, maka bahaya <strong class="text-red-600">RELAPS
+                                ANXIETY</strong> <br class="hidden sm:block">
+                            (kumat laginya anxiety setelah setahun sembuh) akan bisa <strong
+                                class="text-green-600">sangat rendah sekali</strong>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Final Results Section -->
+            <div class="max-w-6xl mx-auto">
+                <div
+                    class="bg-gradient-to-br from-brand-primary to-brand-hover rounded-3xl p-10 md:p-14 shadow-2xl text-white relative overflow-hidden">
+                    <!-- Decorative Elements -->
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -mr-32 -mt-32"></div>
+                    <div class="absolute bottom-0 left-0 w-48 h-48 bg-white/10 rounded-full -ml-24 -mb-24"></div>
+
+                    <div class="relative z-10">
+                        <div class="text-center mb-10">
+                            <div
+                                class="inline-flex items-center justify-center w-16 h-16 bg-white/20 backdrop-blur-sm rounded-full mb-4">
+                                <i data-lucide="target" class="w-8 h-8 text-white"></i>
+                            </div>
+                            <h3 class="text-2xl md:text-3xl font-bold mb-4">
+                                🎯 Apa yang Akan Kamu Capai Dalam 4 Bulan?
+                            </h3>
+                            <p class="text-lg text-white/90">
+                                Bukan hanya <span class="line-through">"sembuh"</span>. <br>
+                                Tapi <strong class="text-xl underline decoration-wavy">NAIK LEVEL</strong>.
+                            </p>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                            <div class="bg-white/10 backdrop-blur-md rounded-xl p-4 border border-white/20">
+                                <div class="flex items-start gap-3">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-white shrink-0 mt-0.5"></i>
+                                    <span class="text-sm"><strong>GERD</strong> jauh lebih stabil</span>
+                                </div>
+                            </div>
+                            <div class="bg-white/10 backdrop-blur-md rounded-xl p-4 border border-white/20">
+                                <div class="flex items-start gap-3">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-white shrink-0 mt-0.5"></i>
+                                    <span class="text-sm"><strong>Kecemasan</strong> menurun drastis</span>
+                                </div>
+                            </div>
+                            <div class="bg-white/10 backdrop-blur-md rounded-xl p-4 border border-white/20">
+                                <div class="flex items-start gap-3">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-white shrink-0 mt-0.5"></i>
+                                    <span class="text-sm"><strong>Kepanikan hilang</strong> karena kamu mengerti
+                                        tubuhmu</span>
+                                </div>
+                            </div>
+                            <div class="bg-white/10 backdrop-blur-md rounded-xl p-4 border border-white/20">
+                                <div class="flex items-start gap-3">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-white shrink-0 mt-0.5"></i>
+                                    <span class="text-sm"><strong>Jantung nyaman</strong>, nafas lebih lega, tidur
+                                        membaik</span>
+                                </div>
+                            </div>
+                            <div class="bg-white/10 backdrop-blur-md rounded-xl p-4 border border-white/20">
+                                <div class="flex items-start gap-3">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-white shrink-0 mt-0.5"></i>
+                                    <span class="text-sm">Rasa <strong>keliyengan mau pingsan</strong> menghilang</span>
+                                </div>
+                            </div>
+                            <div class="bg-white/10 backdrop-blur-md rounded-xl p-4 border border-white/20">
+                                <div class="flex items-start gap-3">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-white shrink-0 mt-0.5"></i>
+                                    <span class="text-sm"><strong>Tidak lagi takut</strong> sensasi tubuh</span>
+                                </div>
+                            </div>
+                            <div class="bg-white/10 backdrop-blur-md rounded-xl p-4 border border-white/20">
+                                <div class="flex items-start gap-3">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-white shrink-0 mt-0.5"></i>
+                                    <span class="text-sm"><strong>Pola makan & hidup</strong> teratur</span>
+                                </div>
+                            </div>
+                            <div class="bg-white/10 backdrop-blur-md rounded-xl p-4 border border-white/20">
+                                <div class="flex items-start gap-3">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-white shrink-0 mt-0.5"></i>
+                                    <span class="text-sm"><strong>Pola pikir dan karakter</strong> lebih matang</span>
+                                </div>
+                            </div>
+                            <div class="bg-white/10 backdrop-blur-md rounded-xl p-4 border border-white/20">
+                                <div class="flex items-start gap-3">
+                                    <i data-lucide="check-circle" class="w-5 h-5 text-white shrink-0 mt-0.5"></i>
+                                    <span class="text-sm"><strong>Hidup terasa</strong> lebih ringan &
+                                        menyenangkan</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="relative w-full min-h-[60vh] flex items-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 z-10 bg-gradient-to-r from-black/70 via-black/50 to-black/30"></div>
+            <img src="assets/img/meditation-forest.jpg" alt="Meditation in Forest"
+                class="w-full h-full object-cover object-center">
+        </div>
+        <div class="relative z-20 w-full px-4 sm:px-6 md:px-12 lg:px-20 py-16">
+            <div class="max-w-7xl mx-auto">
+                <div class="max-w-4xl">
+                    <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight mb-8 text-shadow">
+                        "Hilangnya 1001 Sensasi Di Tubuh <br>
+                        Itu Bukan Berarti Kamu Sudah Keluar <br>
+                        Dari Lingkaran <span class="text-primary">Pola Pikir</span> Anxiety..."
+                    </h2>
+                    <p class="text-sm sm:text-base lg:text-lg text-white leading-relaxed mb-4 opacity-90 text-shadow italic">
+                        "Menghilangkan Sensasi Itu Mudah, Yang Sulit itu adalah Merubah Pola Pikir
+                        Karakter Penderita Anxiety, Agar Tidak Kumat Lagi Di Kemudian Hari."
+                    </p>
+                    <p class="text-xs sm:text-sm lg:text-base text-white opacity-70 font-semibold tracking-wider text-shadow">
+                        ~ ERIK WIBOWO
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- TESTIMONIALS -->
+    <section class="w-full py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 lg:px-20">
+            <div class="text-center mb-12">
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-4">Kata Mereka yang Sudah Sembuh</h2>
+                <div class="w-20 h-1 bg-brand-primary mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Testi 1 -->
+                <div class="bg-slate-50 p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                    <div class="flex gap-1 text-yellow-400 mb-3">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-slate-600 text-sm italic mb-4">"Saya menderita gerd 2 tahun pasca melahirkan.
+                        Sekarang sensasi hilang total dan bisa urus anak dengan tenang."</p>
+                    <p class="font-bold text-slate-900 text-sm">- Hermiati, 24 Th</p>
+                </div>
+
+                <!-- Testi 2 -->
+                <div class="bg-slate-50 p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                    <div class="flex gap-1 text-yellow-400 mb-3">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-slate-600 text-sm italic mb-4">"Dulu bolak balik UGD karena jantung berdebar.
+                        Ternyata itu panic attack. Metode 4P membuka mata saya."</p>
+                    <p class="font-bold text-slate-900 text-sm">- Rizwal Syah L.</p>
+                </div>
+
+                <!-- Testi 3 -->
+                <div class="bg-slate-50 p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow">
+                    <div class="flex gap-1 text-yellow-400 mb-3">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-slate-600 text-sm italic mb-4">"Napas pendek dan dada mengganjal hilang setelah
+                        perbaiki pola makan dan pola pikir di bulan pertama."</p>
+                    <p class="font-bold text-slate-900 text-sm">- Irvan Diaz</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="relative w-full min-h-screen flex items-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 z-10 bg-gradient-to-r from-black/70 via-black/50 to-black/30"></div>
+            <img src="assets/img/seminar-metode4p.jpg" alt="Meditation in Forest"
+                class="w-full h-full object-cover object-center">
+        </div>
+
+        <div class="relative z-20 w-full px-4 sm:px-6 md:px-12 lg:px-20 py-16">
+            <div class="max-w-7xl mx-auto flex justify-center md:justify-end">
+                <div class="max-w-3xl text-center md:text-right">
+                    <h2
+                        class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-white leading-tight mb-8 text-shadow">
+                        Pikiran Akan Sulit Ditenangkan Jika<br>
+                        Badan Terus Menerus Merasakan Sensasi.<br>
+                        Meditasi <span class="text-sky-400">Bukan</span> Jawaban Yang Utuh.
+                    </h2>
+
+                    <p class="text-sm sm:text-base lg:text-lg text-white leading-relaxed mb-3 opacity-90 text-shadow italic">
+                        "Metode 4P Menggunakan Terapi Bottom Up, Yaitu Kita Fokus Memulihkan Badan 
+                        Dalam Rangka Untuk Memulihkan Pikiran Dan Emosi Dari Cemas Berlebihan..."
+                    </p>
+
+                    <p class="text-xs sm:text-sm text-white opacity-70 italic text-shadow">
+                        ~ erikwibowo
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ABOUT ERIK -->
+    <section class="w-full py-16 md:py-24 bg-brand-dark text-white border-t border-slate-800 relative overflow-hidden">
+        <!-- Decorative Background -->
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-20 left-10 w-96 h-96 bg-brand-primary rounded-full blur-3xl"></div>
+            <div class="absolute bottom-20 right-10 w-80 h-80 bg-blue-500 rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 md: px-12 lg:px-20 relative z-10">
+
+            <!-- Main Content -->
+            <div class="flex flex-col md:flex-row items-center gap-10 md:gap-16 mb-16">
+
+                <!-- Photo -->
+                <div class="w-full md:w-1/3 lg:w-2/5">
+                    <div class="relative group">
+                        <!-- Glow Effect -->
+                        <div
+                            class="absolute inset-0 bg-gradient-to-br from-brand-primary to-blue-500 rounded-2xl blur-2xl opacity-40 group-hover:opacity-60 transition-opacity duration-500">
+                        </div>
+
+                        <!-- Image -->
+                        <img src="assets/img/erik-wibowo.jpg" alt="Erik Wibowo"
+                            class="relative rounded-2xl w-full shadow-2xl grayscale group-hover:grayscale-0 transition-all duration-500 object-cover aspect-square border-4 border-slate-700 group-hover:border-brand-primary">
+
+                        <!-- Badge Overlay -->
+                        <div
+                            class="absolute bottom-4 left-4 right-4 bg-gradient-to-r from-brand-primary/90 to-brand-hover/90 backdrop-blur-sm rounded-xl p-3 border border-white/20">
+                            <p class="text-white font-bold text-sm text-center flex items-center justify-center gap-2">
+                                <i data-lucide="award" class="w-4 h-4"></i>
+                                Pencipta Metode 4P
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bio Content -->
+                <div class="w-full md:w-2/3 lg:w-3/5">
+                    <div class="mb-6">
+                        <div
+                            class="inline-flex items-center gap-2 bg-brand-primary/20 border border-brand-primary/40 px-4 py-2 rounded-full text-sm font-semibold text-brand-primary mb-4">
+                            <i data-lucide="user-circle" class="w-4 h-4"></i>
+                            Pendiri & Mentor
+                        </div>
+                        <h2 class="text-3xl md:text-4xl font-bold mb-4">Tentang Erik Wibowo</h2>
+                    </div>
+
+                    <!-- Quote Box -->
+                    <div
+                        class="bg-slate-800/50 backdrop-blur-sm border-l-4 border-brand-primary rounded-r-xl p-6 mb-8 relative">
+                        <i data-lucide="quote"
+                            class="absolute top-4 right-4 w-8 h-8 text-brand-primary/20 fill-current"></i>
+                        <p class="text-slate-200 italic text-lg leading-relaxed relative z-10">
+                            "Ini bukan teori. <br>
+                            Ini <strong class="text-white">pengalaman nyata saya</strong> yang diubah menjadi metode
+                            yang <strong class="text-brand-primary">sangat bisa dipraktikkan</strong>."
+                        </p>
+                    </div>
+
+                    <!-- Credentials Grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="flex items-start gap-3 text-slate-300 group">
+                            <div
+                                class="bg-brand-primary/20 p-2 rounded-lg group-hover:bg-brand-primary/30 transition-colors">
+                                <i data-lucide="heart-pulse" class="text-brand-primary w-5 h-5 shrink-0"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-white text-sm">Pejuang Anxiety</p>
+                                <p class="text-xs text-slate-400">+ psikosomatis sejak 2011</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 text-slate-300 group">
+                            <div
+                                class="bg-brand-primary/20 p-2 rounded-lg group-hover:bg-brand-primary/30 transition-colors">
+                                <i data-lucide="lightbulb" class="text-brand-primary w-5 h-5 shrink-0"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-white text-sm">Pencipta Metode 4P</p>
+                                <p class="text-xs text-slate-400">Sejak 2016</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 text-slate-300 group">
+                            <div
+                                class="bg-brand-primary/20 p-2 rounded-lg group-hover:bg-brand-primary/30 transition-colors">
+                                <i data-lucide="book-open" class="text-brand-primary w-5 h-5 shrink-0"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-white text-sm">Penulis 3 Buku</p>
+                                <p class="text-xs text-slate-400">Tentang sembuh anxiety (2014)</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 text-slate-300 group">
+                            <div
+                                class="bg-brand-primary/20 p-2 rounded-lg group-hover:bg-brand-primary/30 transition-colors">
+                                <i data-lucide="building-2" class="text-brand-primary w-5 h-5 shrink-0"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-white text-sm">Founder Yayasan</p>
+                                <p class="text-xs text-slate-400">Anxiety Care Indonesia</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 text-slate-300 group">
+                            <div
+                                class="bg-brand-primary/20 p-2 rounded-lg group-hover:bg-brand-primary/30 transition-colors">
+                                <i data-lucide="newspaper" class="text-brand-primary w-5 h-5 shrink-0"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-white text-sm">Diulas Media Online</p>
+                                <p class="text-xs text-slate-400">Edukasi saraf vagus & GERD</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 text-slate-300 group">
+                            <div
+                                class="bg-brand-primary/20 p-2 rounded-lg group-hover:bg-brand-primary/30 transition-colors">
+                                <i data-lucide="users" class="text-brand-primary w-5 h-5 shrink-0"></i>
+                            </div>
+                            <div>
+                                <p class="font-semibold text-white text-sm">Ribuan Alumni</p>
+                                <p class="text-xs text-slate-400">Keluar dari GERD–Anxiety</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Statistics Section -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-16">
+
+                <!-- Stat 1 -->
+                <div
+                    class="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-6 text-center border border-slate-700 hover:border-brand-primary transition-colors group">
+                    <div
+                        class="flex items-center justify-center w-12 h-12 bg-brand-primary/20 rounded-full mx-auto mb-3 group-hover:bg-brand-primary/30 transition-colors">
+                        <i data-lucide="calendar" class="w-6 h-6 text-brand-primary"></i>
+                    </div>
+                    <p class="text-3xl font-bold text-white mb-1">13+</p>
+                    <p class="text-xs text-slate-400 uppercase tracking-wide">Tahun Pengalaman</p>
+                </div>
+
+                <!-- Stat 2 -->
+                <div
+                    class="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-6 text-center border border-slate-700 hover:border-brand-primary transition-colors group">
+                    <div
+                        class="flex items-center justify-center w-12 h-12 bg-brand-primary/20 rounded-full mx-auto mb-3 group-hover:bg-brand-primary/30 transition-colors">
+                        <i data-lucide="book" class="w-6 h-6 text-brand-primary"></i>
+                    </div>
+                    <p class="text-3xl font-bold text-white mb-1">3</p>
+                    <p class="text-xs text-slate-400 uppercase tracking-wide">Buku Diterbitkan</p>
+                </div>
+
+                <!-- Stat 3 -->
+                <div
+                    class="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-6 text-center border border-slate-700 hover:border-brand-primary transition-colors group">
+                    <div
+                        class="flex items-center justify-center w-12 h-12 bg-brand-primary/20 rounded-full mx-auto mb-3 group-hover:bg-brand-primary/30 transition-colors">
+                        <i data-lucide="users-2" class="w-6 h-6 text-brand-primary"></i>
+                    </div>
+                    <p class="text-3xl font-bold text-white mb-1">1000+</p>
+                    <p class="text-xs text-slate-400 uppercase tracking-wide">Peserta Terbantu</p>
+                </div>
+
+                <!-- Stat 4 -->
+                <div
+                    class="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-6 text-center border border-slate-700 hover:border-brand-primary transition-colors group">
+                    <div
+                        class="flex items-center justify-center w-12 h-12 bg-brand-primary/20 rounded-full mx-auto mb-3 group-hover:bg-brand-primary/30 transition-colors">
+                        <i data-lucide="sparkles" class="w-6 h-6 text-brand-primary"></i>
+                    </div>
+                    <p class="text-3xl font-bold text-white mb-1">8+</p>
+                    <p class="text-xs text-slate-400 uppercase tracking-wide">Tahun Metode 4P</p>
+                </div>
+
+            </div>
+
+            <!-- Media Coverage Section -->
+            <div class="bg-slate-800/30 backdrop-blur-sm rounded-3xl p-8 md:p-10 border border-slate-700">
+                <div class="text-center mb-8">
+                    <div
+                        class="inline-flex items-center gap-2 bg-brand-primary/20 border border-brand-primary/40 px-4 py-2 rounded-full text-sm font-semibold text-brand-primary mb-4">
+                        <i data-lucide="tv" class="w-4 h-4"></i>
+                        Liputan Media
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-3">Diulas Banyak Media Online</h3>
+                    <p class="text-slate-400 text-sm">
+                        Sebagai pejuang anxiety yang membagikan edukasi tentang <strong class="text-slate-300">sistem
+                            saraf vagus, asam lambung, GERD dan anxiety</strong>
+                    </p>
+                </div>
+
+                <!-- Media Logos Placeholder -->
+                <div class="flex flex-wrap items-center justify-center gap-8 opacity-60">
+                    <div
+                        class="bg-slate-700/50 px-6 py-3 rounded-lg text-slate-400 text-sm font-medium border border-slate-600">
+                        Media Online 1
+                    </div>
+                    <div
+                        class="bg-slate-700/50 px-6 py-3 rounded-lg text-slate-400 text-sm font-medium border border-slate-600">
+                        Media Online 2
+                    </div>
+                    <div
+                        class="bg-slate-700/50 px-6 py-3 rounded-lg text-slate-400 text-sm font-medium border border-slate-600">
+                        Media Online 3
+                    </div>
+                    <div
+                        class="bg-slate-700/50 px-6 py-3 rounded-lg text-slate-400 text-sm font-medium border border-slate-600">
+                        Media Online 4
+                    </div>
+                </div>
+            </div>
+
+            <!-- Final Statement -->
+            <div class="mt-12 text-center">
+                <div
+                    class="inline-flex flex-col sm:flex-row items-center gap-3 bg-gradient-to-r from-brand-primary/20 to-blue-500/20 backdrop-blur-sm border border-brand-primary/30 px-8 py-5 rounded-2xl">
+                    <i data-lucide="heart-handshake" class="w-8 h-8 text-brand-primary shrink-0"></i>
+                    <p class="text-white font-semibold text-lg">
+                        Telah membantu <span class="text-brand-primary font-bold">ribuan peserta</span> keluar dari
+                        lingkaran GERD–Anxiety
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA SECTION (Daftar) -->
+    <!-- CTA SECTION (Daftar) -->
+    <section id="daftar"
+        class="w-full py-16 md:py-24 bg-gradient-to-br from-brand-soft via-slate-50 to-blue-50 relative overflow-hidden">
+        <!-- Decorative Background Elements -->
+        <div class="absolute inset-0 opacity-30">
+            <div class="absolute top-10 left-10 w-72 h-72 bg-brand-primary/20 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-10 right-10 w-96 h-96 bg-blue-400/20 rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 relative z-10">
+
+            <!-- Main Header -->
+            <div class="text-center mb-12">
+                <div
+                    class="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm border border-brand-primary/30 px-4 py-2 rounded-full text-sm font-semibold text-brand-primary mb-6 shadow-sm">
+                    <i data-lucide="calendar-check" class="w-4 h-4"></i>
+                    Pendaftaran Terbuka
+                </div>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 mb-6 leading-tight">
+                    📥 Daftar Program <br>
+                    <span class="text-brand-primary">"Sembuh Tanpa Obat Dalam 4 Bulan"</span>
+                </h2>
+                <p class="text-lg text-slate-600 max-w-2xl mx-auto mb-8">
+                    Batch peserta perbulan <strong class="text-slate-800">sangat terbatas</strong> agar pendampingan
+                    lebih optimal.
+                </p>
+
+                <!-- Primary CTA Button -->
+                <a href="#"
+                    class="inline-flex items-center gap-3 bg-gradient-to-r from-brand-primary to-brand-hover text-white font-bold text-xl px-10 py-5 rounded-2xl shadow-2xl shadow-brand-primary/40 hover:shadow-3xl hover:-translate-y-1 transition-all duration-300 group">
+                    <i data-lucide="rocket" class="w-7 h-7 group-hover:scale-110 transition-transform"></i>
+                    GABUNG SEKARANG
+                    <i data-lucide="arrow-right" class="w-6 h-6 group-hover:translate-x-1 transition-transform"></i>
+                </a>
+            </div>
+
+            <!-- Divider -->
+            <div class="relative mb-12">
+                <div class="absolute inset-0 flex items-center">
+                    <div class="w-full border-t-2 border-slate-200"></div>
+                </div>
+                <div class="relative flex justify-center">
+                    <span
+                        class="bg-gradient-to-br from-brand-soft to-slate-50 px-6 py-2 text-slate-500 text-sm font-medium rounded-full border border-slate-200">
+                        Atau hubungi admin jika
+                    </span>
+                </div>
+            </div>
+
+            <!-- Special Cases Section -->
+            <div class="grid grid-cols-1 md: grid-cols-3 gap-6 mb-12">
+
+                <!-- Option 1: VIP Incognito -->
+                <div
+                    class="bg-white/90 backdrop-blur-sm rounded-2xl p-8 border-2 border-purple-200 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group relative overflow-hidden">
+                    <div
+                        class="absolute top-0 right-0 w-24 h-24 bg-purple-100 rounded-full opacity-50 -mr-12 -mt-12 group-hover:scale-150 transition-transform duration-500">
+                    </div>
+
+                    <div class="relative z-10">
+                        <div
+                            class="flex items-center justify-center w-14 h-14 bg-purple-100 rounded-2xl mb-4 group-hover:bg-purple-500 transition-colors">
+                            <i data-lucide="shield-check"
+                                class="w-7 h-7 text-purple-600 group-hover:text-white transition-colors"></i>
+                        </div>
+                        <div class="bg-purple-50 border border-purple-200 px-3 py-1 rounded-full inline-block mb-3">
+                            <span class="text-xs font-bold text-purple-700">1. KELAS VIP</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-800 mb-3">Centang Biru / Public Figure</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Ingin mengikuti kelas VIP khusus dengan <strong class="text-purple-700">status
+                                incognito</strong> untuk privasi maksimal.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Option 2: Premium Class -->
+                <div
+                    class="bg-white/90 backdrop-blur-sm rounded-2xl p-8 border-2 border-orange-200 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 group relative overflow-hidden">
+                    <div
+                        class="absolute top-0 right-0 w-24 h-24 bg-orange-100 rounded-full opacity-50 -mr-12 -mt-12 group-hover: scale-150 transition-transform duration-500">
+                    </div>
+
+                    <div class="relative z-10">
+                        <div
+                            class="flex items-center justify-center w-14 h-14 bg-orange-100 rounded-2xl mb-4 group-hover:bg-orange-500 transition-colors">
+                            <i data-lucide="crown"
+                                class="w-7 h-7 text-orange-600 group-hover:text-white transition-colors"></i>
+                        </div>
+                        <div class="bg-orange-50 border border-orange-200 px-3 py-1 rounded-full inline-block mb-3">
+                            <span class="text-xs font-bold text-orange-700">2. KELAS PREMIUM</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-800 mb-3">Grup Eksklusif</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Ingin mengikuti kelas Premium dengan jumlah orang yang <strong class="text-orange-700">lebih
+                                sedikit</strong> untuk perhatian lebih intens.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Option 3: Questions -->
+                <div
+                    class="bg-white/90 backdrop-blur-sm rounded-2xl p-8 border-2 border-blue-200 shadow-lg hover: shadow-xl hover:-translate-y-1 transition-all duration-300 group relative overflow-hidden">
+                    <div
+                        class="absolute top-0 right-0 w-24 h-24 bg-blue-100 rounded-full opacity-50 -mr-12 -mt-12 group-hover:scale-150 transition-transform duration-500">
+                    </div>
+
+                    <div class="relative z-10">
+                        <div
+                            class="flex items-center justify-center w-14 h-14 bg-blue-100 rounded-2xl mb-4 group-hover:bg-blue-500 transition-colors">
+                            <i data-lucide="help-circle"
+                                class="w-7 h-7 text-blue-600 group-hover:text-white transition-colors"></i>
+                        </div>
+                        <div class="bg-blue-50 border border-blue-200 px-3 py-1 rounded-full inline-block mb-3">
+                            <span class="text-xs font-bold text-blue-700">3. PERTANYAAN</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-800 mb-3">Konsultasi Gratis</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">
+                            Jika ada <strong class="text-blue-700">pertanyaan lainnya</strong> seputar program, metode,
+                            atau kondisi khusus kamu.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Contact Methods -->
+            <div class="bg-white/80 backdrop-blur-sm rounded-3xl p-8 md:p-10 shadow-xl border border-slate-200">
+                <div class="text-center mb-8">
+                    <h3 class="text-xl font-bold text-slate-800 mb-2 flex items-center justify-center gap-2">
+                        <i data-lucide="phone" class="w-5 h-5 text-brand-primary"></i>
+                        Pilih Cara Menghubungi Admin:
+                    </h3>
+                    <p class="text-sm text-slate-500">Pilih metode yang paling nyaman untuk kamu</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+
+                    <!-- WhatsApp Button -->
+                    <a href="#"
+                        class="group flex flex-col items-center justify-center bg-gradient-to-br from-green-50 to-white border-2 border-green-400 p-6 rounded-xl hover:bg-gradient-to-br hover:from-green-500 hover:to-green-600 hover:border-green-600 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+                        <div class="bg-green-100 p-3 rounded-full mb-3 group-hover:bg-white/20 transition-colors">
+                            <i data-lucide="message-circle"
+                                class="w-6 h-6 text-green-600 group-hover:text-white transition-colors"></i>
+                        </div>
+                        <span
+                            class="text-base font-bold text-slate-800 group-hover:text-white transition-colors">WhatsApp</span>
+                        <span class="text-xs text-slate-500 mt-1 group-hover:text-green-100 transition-colors">Respon
+                            Cepat ⚡</span>
+                    </a>
+
+                    <!-- Email Button -->
+                    <a href="#"
+                        class="group flex flex-col items-center justify-center bg-gradient-to-br from-blue-50 to-white border-2 border-blue-400 p-6 rounded-xl hover:bg-gradient-to-br hover: from-blue-500 hover: to-blue-600 hover: border-blue-600 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+                        <div class="bg-blue-100 p-3 rounded-full mb-3 group-hover:bg-white/20 transition-colors">
+                            <i data-lucide="mail"
+                                class="w-6 h-6 text-blue-600 group-hover:text-white transition-colors"></i>
+                        </div>
+                        <span
+                            class="text-base font-bold text-slate-800 group-hover:text-white transition-colors">Email</span>
+                        <span class="text-xs text-slate-500 mt-1 group-hover:text-blue-100 transition-colors">Untuk
+                            Kerjasama 🤝</span>
+                    </a>
+
+                    <!-- Form Button -->
+                    <a href="#"
+                        class="group flex flex-col items-center justify-center bg-gradient-to-br from-sky-50 to-white border-2 border-brand-primary p-6 rounded-xl hover:bg-gradient-to-br hover:from-brand-primary hover:to-brand-hover hover:border-brand-hover transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+                        <div class="bg-sky-100 p-3 rounded-full mb-3 group-hover:bg-white/20 transition-colors">
+                            <i data-lucide="file-text"
+                                class="w-6 h-6 text-brand-primary group-hover:text-white transition-colors"></i>
+                        </div>
+                        <span
+                            class="text-base font-bold text-slate-800 group-hover:text-white transition-colors">Formulir</span>
+                        <span class="text-xs text-slate-500 mt-1 group-hover:text-sky-100 transition-colors">Daftar
+                            Langsung 📝</span>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- Trust Badge -->
+            <div class="mt-12 text-center">
+                <div class="inline-flex items-center gap-2 bg-green-50 border border-green-200 px-6 py-3 rounded-full">
+                    <i data-lucide="shield-check" class="w-5 h-5 text-green-600"></i>
+                    <span class="text-sm font-semibold text-green-800">
+                        Pendampingan Terpercaya & Terbukti Efektif
+                    </span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 py-10 border-t border-slate-800 text-center text-sm">
+        <div class="max-w-7xl mx-auto px-4">
+            <p>&copy; 2026 Metode 4P by Erik Wibowo. Hak Cipta Dilindungi Undang-Undang.</p>
+        </div>
+    </footer>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
